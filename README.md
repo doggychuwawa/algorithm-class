@@ -1,1 +1,2 @@
-# algorithm-class
+# \# Lecture 1: Introduce to Algorithms
+
